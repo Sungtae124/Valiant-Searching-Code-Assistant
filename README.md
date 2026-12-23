@@ -61,6 +61,9 @@ Extension을 통해서 수많은 프로그래밍 언어와 다양한 테마를 �
     npm install -g yo
     npm install -g yo generator-code
     
+    cd VSCodeAssistant-AssistCodeLingo
+    npm install
+    
     pip install numpy
     pip install gensim
     pip install openai
